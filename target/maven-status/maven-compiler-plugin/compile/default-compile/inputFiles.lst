@@ -1,0 +1,16 @@
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\Application.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\config\KafkaConfig.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\controller\AlertController.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\controller\TransactionController.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\event\FraudEvaluatedEvent.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\event\RiskLevel.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\event\TransactionReceivedEvent.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\kafka\AlertConsumer.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\kafka\FraudDetectionConsumer.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\kafka\FraudProducer.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\kafka\TransactionProducer.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\model\Alert.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\model\TransactionDto.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\service\AlertService.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\service\RiskEvaluationService.java
+C:\FraudAlertapplication\FraudAlert\src\main\java\com\fraud\service\TransactionService.java
